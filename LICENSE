@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Jahsehalol
+Copyright (c) 2026 BadWarn / Raze Reuploader Contributors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -9,8 +9,8 @@ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
 copies of the Software, and to permit persons to whom the Software is
 furnished to do so, subject to the following conditions:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+SPECIAL CONDITION REGARDING AUDIO ASSETS & PLATFORM FEES:
+Due to Roblox's platform fee structures and upload limitations for audio, the authors and contributors of Raze Reuploader expressly disclaim any liability for Robux charges, currency deductions, account restrictions, or platform penalties incurred by the user through the reuploading of sound assets. Users acknowledge that audio reuploads may consume platform currency and agree to use audio batch-processing features entirely at their own risk.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
