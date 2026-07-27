@@ -1,4 +1,7 @@
-Disclaimer: This tool is intended for educational purposes and personal asset management within Roblox Studio.
+Disclaimer: This tool is intended for educational purposes and personal asset management within Roblox Studio. 
+
+> ⚠️ **Important Note on Audio Assets:** 
+> Due to Roblox's platform fees and upload limitations for audio, reuploading sounds may consume Robux or trigger monthly upload limits depending on your verified developer status. **Raze Reuploader** includes an optional toggle to skip audio assets automatically. Use audio batch-uploading at your own discretion..
 
 📌 Features
 Efficient Asset Management: Seamlessly reupload and manage assets directly within your Roblox development workflow.
